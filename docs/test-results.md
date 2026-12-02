@@ -1,6 +1,6 @@
 # Test results
 
-Everything on this page was measured on the rev 0.7 prototype, the first board, built by JLCPCB and tested in November 2026 with bring-up firmware. Rev 1.0 keeps the same analog circuit and adds protection and features (see the [changelog](../CHANGELOG.md)). I'll add rev 1.0 results once those boards are built.
+Everything on this page was measured on the rev 0.7 prototype, the first board, built by JLCPCB and tested in November 2026 with bring-up firmware. Rev 1.0 keeps the same analog circuit and adds protection and features. I'll add rev 1.0 results once those boards are built.
 
 ## Power and ID (on USB)
 
